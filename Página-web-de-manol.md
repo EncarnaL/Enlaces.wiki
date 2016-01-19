@@ -1,1 +1,0 @@
-https://s3-eu-west-1.amazonaws.com//hitd/tame/index.html#/
