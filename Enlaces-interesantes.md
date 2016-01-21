@@ -13,3 +13,5 @@ https://s3-eu-west-1.amazonaws.com//hitd/tame/index.html#/
 http://openweathermap.org/
 http://api.openweathermap.org/data/2.5/weather?q=Mislata,uk&units=metric&appid=2de143494c0b295cca9337e1e96b00e0
 http://www.jsoneditoronline.org/
+
+ç¡http://bootsnipp.com/
