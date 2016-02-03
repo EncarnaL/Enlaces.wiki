@@ -17,3 +17,5 @@ http://www.jsoneditoronline.org/
 http://bootsnipp.com/
 
 https://developer.mozilla.org/es/docs/Web/JavaScript/Guide/Introducci%C3%B3n
+
+Tutorial sobre editor Sublime Text 3
