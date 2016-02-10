@@ -18,4 +18,4 @@ http://bootsnipp.com/
 
 https://developer.mozilla.org/es/docs/Web/JavaScript/Guide/Introducci%C3%B3n
 
-Tutorial sobre editor Sublime Text 3
+https://processwire.com/talk/topic/9858-script-to-create-new-pw-in-bitnami-stack/ (pagina de manol)
