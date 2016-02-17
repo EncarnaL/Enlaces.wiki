@@ -23,3 +23,5 @@ https://processwire.com/talk/topic/9858-script-to-create-new-pw-in-bitnami-stack
 http://www.putty.org/ (programa para el servidor)
 
 http://processwire.com/ (Página de para descargar módulos)
+
+http://moodle.indinet.es/ (enlace para crear página web, manol.
