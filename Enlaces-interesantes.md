@@ -25,3 +25,8 @@ http://www.putty.org/ (programa para el servidor)
 http://processwire.com/ (Página de para descargar módulos)
 
 http://moodle.indinet.es/ (enlace para crear página web, manol.
+
+https://pixlr.com/editor/ (photosoft en linea)
+
+https://www.autocad360.com/ (autocad en linea)
+
